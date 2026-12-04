@@ -15,8 +15,8 @@ Live site (GitHub Pages): **https://lovelytingy.github.io/LocAlarmDocs/**
 
 ## GitHub Pages Configuration
 
-- Uses [.github/workflows/pages.yml](.github/workflows/pages.yml) (`actions/checkout@v7` with SHA-256 support, `actions/configure-pages@v6`, `actions/upload-pages-artifact@v5`, `actions/deploy-pages@v5`) to publish the static site on pushes to `main`.
-- Includes `.nojekyll` so static HTML pages (`index.html`, `about.html`, `privacy-policy.html`, `terms.html`) and `styles.css` are served directly even when deploying from the `main` branch root.
+- Served from `main` (`/ (root)`) via GitHub's built-in `pages build and deployment`.
+- Includes `.nojekyll` so static HTML pages (`index.html`, `about.html`, `privacy-policy.html`, `terms.html`) and `styles.css` are published directly alongside the Markdown docs.
 
 ## Submodule Usage
 

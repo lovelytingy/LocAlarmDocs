@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About LocAlarm</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">LA</span>
+        <span>LocAlarm</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html">About</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Overview</span>
+      <h1>About LocAlarm</h1>
+      <p class="lead">
+        Built for commuters and travelers, LocAlarm combines Android Google Play Services geofencing, local Room storage, and tactile Material 3 design to wake you up at the right place.
+      </p>
+      <div class="badge-row">
+        <span class="badge">On-Device Storage</span>
+        <span class="badge">Arrival &amp; Departure</span>
+        <span class="badge">5 Built-In Themes</span>
+        <span class="badge">Auto-Rearm Alarms</span>
+      </div>
+    </section>
+
+    <div class="stack">
+      <section class="card">
+        <h2>Core Capabilities</h2>
+        <ul>
+          <li><strong>Map Picker &amp; Destination Search:</strong> Search places or drag the map marker to fine-tune coordinates.</li>
+          <li><strong>Flexible Alert Radius:</strong> Select preset distances (250 m to 5 km) or dial in a custom radius (100 m – 10 km on the map picker; 100 m – 5 km in alarm details).</li>
+          <li><strong>Trigger Modes:</strong> Choose <em>On Arrival</em> or <em>On Departure</em> triggers, plus optional recurring auto-rearm.</li>
+          <li><strong>Full-Screen Alarm Experience:</strong> Dedicated ringing foreground service with custom alarm tone selection, vibration, snooze (5 min), and dismiss controls.</li>
+          <li><strong>Themes &amp; Haptics:</strong> Supports System, Light, Dark, Deep Ocean Blue, and Deep Forest Green themes with semantic tactile feedback on switches and radius controls.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Permissions Used</h2>
+        <ul>
+          <li><strong>Precise &amp; Background Location:</strong> Required to monitor active geofence boundaries when the screen is off or LocAlarm is in the background.</li>
+          <li><strong>Notifications &amp; Full-Screen Alerts:</strong> Required to deliver audible and lock-screen arrival alarms.</li>
+          <li><strong>Run at Startup:</strong> Restores active geofences after device reboot or app update.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Best Practices for Reliable Triggers</h2>
+        <ul>
+          <li>Use <strong>1000 m – 5000 m</strong> for express trains or highway driving, and <strong>250 m – 500 m</strong> for walking or city transit.</li>
+          <li>Set battery optimization for LocAlarm to <strong>Unrestricted</strong> on devices with aggressive background app limits, and keep high-accuracy location enabled.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>LocAlarm Documentation</span>
+    <span><a href="privacy-policy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="mailto:lovelytingy+localarm@gmail.com">lovelytingy+localarm@gmail.com</a></span>
+  </footer>
+</body>
+</html>
